@@ -1,0 +1,13 @@
+{
+  "name": "mkh-worker",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/worker.js",
+  "scripts": {
+    "dev": "node src/worker.js"
+  },
+  "dependencies": {
+    "bullmq": "^5.8.0",
+    "ioredis": "^5.4.1"
+  }
+}

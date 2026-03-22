@@ -1,0 +1,5 @@
+FROM node:20-alpine
+RUN adduser -D app
+WORKDIR /sandbox
+USER app
+CMD ["sh", "-c", "node script.js"]

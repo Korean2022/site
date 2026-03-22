@@ -1,0 +1,5 @@
+{
+  "name": "mkh-platform",
+  "private": true,
+  "workspaces": ["backend", "worker", "frontend"]
+}
